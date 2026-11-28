@@ -17,6 +17,10 @@ h2 {
   font-weight: bold;
   
 }
+
+
+
+
 .fa-linkedin-square{
     font-size: 34px;
 
@@ -33,6 +37,13 @@ h2 {
  
 }
 .fa-envelope:hover{
+    color: red;
+}
+.fa-phone{
+  padding-left: 10px;
+  font-size: 30px;
+}
+.fa-phone:hover{
     color: red;
 }
 .emailaddress:hover{
