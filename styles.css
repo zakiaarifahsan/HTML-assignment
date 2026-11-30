@@ -77,3 +77,18 @@ h2 {
 .emailaddress:hover{
   font-weight: bold;
 }
+@media (max-width: 576px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .nav-link {
+        padding: 8px !important;
+        margin: 2px;
+    }
+}
