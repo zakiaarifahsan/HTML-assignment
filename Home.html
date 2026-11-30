@@ -21,13 +21,26 @@
         </div>
         <div class="col-8 ">
          
-            <div>
-              <ul class="nav justify-content-end ">
-                <li class="nav-item active"> <a class="nav-link text-white" href="#">Home</a></li>
-                <li class="nav-item"><a class="nav-link text-white" href="#">About</a></li>
-                <li class="nav-item"><a class="nav-link text-white" href="#">Education</a></li>
-                <li class="nav-item"><a class="nav-link text-white" href="#">Contact</a></li>
-              </ul>
+            <div class="">
+                <ul class="nav justify-content-end">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white active" href="./Home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="./About.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#education">Education</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
             </div>
         </div>
            
@@ -37,7 +50,7 @@
             <div class="jumbotron jumbotron-fluid rounded-0 py-5" style="background: url('images/Analysis output 1.png') no-repeat; background-size: cover; width: 100%; min-height: 60vh; background-position: center;">
                 <div class="text-dark text-center my-5">
                     <h1 class=" fw-bolder fs-1">Welcome to My Portfolio</h1>
-                    <p class=" fst-italic fs-3">Zakia Arif Ahsan </p>
+                    <p class=" fst-italic fs-3 fw-bold">Zakia Arif Ahsan </p>
                     <p class=" fs-5">Aspiring Web Developer and Designer</p>
                 </div>
           </div>
@@ -51,20 +64,18 @@
             <div class="col-6 p-4 border border-danger-subtle ">
             <div class="row ">
                     <div class="col-6  p-1 ">
-                        <img class="img-fluid rounded  " style="object-fit: cover; display: block; " src="images/aboutMe.png" alt="about me picture" />
+                        <img class="img-fluid rounded" style="object-fit: cover; display: block; " src="images/aboutMe.png" alt="about me picture" />
                     </div>
                     <div class="col-6">
                         <h2>About Me</h2>
-                        <p>I'm Zakia Arif, a Computer Science graduate with a passion for web developmment, data analysis and innovative design. I love turning ideas into reality through Code!</p>
+                        <p>I'm Zakia Arif, a Computer Science graduate with a passion for web developmment, data analysis and innovative design. I love turning ideas into reality through <i>Code!</i></p>
                     </div>
             </div>
             </div>
                 
             <div class="col-6 p-4  border border-danger-subtle">
                 <div class="row">
-                    <div class="col-6 p-0 ">
-                        <img class="img-fluid rounded" src="images/MySkills.png" alt="my skill picture" " style="object-fit: cover; display: block;" />
-                    </div>
+                    
                     <div class="col-6 ">
                         <h2>My Skills</h2>
                         <!-- <p>I'm Zakia Arif, a Computer Science graduate with a passion for web developmment, data analysis and innovative design. I love turning ideas into reality through Code!</p> -->
@@ -75,6 +86,9 @@
                             <li>Data Analysis</li>
                             <li>Problem Solving</li>
                         </ul>
+                    </div>
+                    <div class="col-6 p-0 ">
+                        <img class="img-fluid rounded" src="images/MySkills.png" alt="my skill picture" style="object-fit: cover; display: block;" />
                     </div>
                 </div>
             </div>
@@ -87,17 +101,17 @@
           <div class="row">
             <div class="col-6 p-1 ">
               
-              <!-- <div class="container"> -->
-                <img class="img-fluid rounded" src="images/MyProjects.png" alt="about me picture" " style="object-fit: cover; display: block;" />
-              <!-- </div> -->
-              
+                <a href="https://docs.google.com/document/d/1D_F6rxw-4sRIt-OljHruAZnAPqzcWIeD9nfyRDGrtuU/edit?usp=sharing" target="_blank">
+                <img class="img-fluid rounded"  src="images/MyProjects.png" alt="about me picture" style="object-fit: cover; display: block;"  />
+             
+              </a>
               <!-- <p>col1</p> -->
             </div>
             <div class="col-6 ">
               <h2>My Projects</h2>
               <p>You can see my projects in the following link</p>
               
-              <a href="https://docs.google.com/document/d/1D_F6rxw-4sRIt-OljHruAZnAPqzcWIeD9nfyRDGrtuU/edit?usp=sharing">Explore My Work</a>
+              <a href="https://docs.google.com/document/d/1D_F6rxw-4sRIt-OljHruAZnAPqzcWIeD9nfyRDGrtuU/edit?usp=sharing" target="_blank">Explore My Work</a>
             
             </div>
             
@@ -106,19 +120,16 @@
         </div>
         <div class="col-6  p-4 border border-danger-subtle " >
           <div class="row">
-            <div class="col-6 p-1 ">
-              <!-- <div class="container"> -->
-                <img class="img-fluid rounded  " style="object-fit: cover; display: block;" src="images/Education.png" alt="about me picture" />
-              <!-- </div> -->
-              
-              <!-- <p>col1</p> -->
-            </div>
-            <div class="col-6 ">
+            
+            <div class="col-6 " id="education">
               <h2>Education</h2>
               <h5 class="fw-bold">MSc Computer Science</h5>
               <p>University of Saskatchewan</p>
               <h5 class="fw-bold">BSc Interactive System Design</h5>
               <p>University of Saskatchewan</p>
+            </div>
+            <div class="col-6 p-1 ">
+              <img class="img-fluid rounded" style="object-fit: cover; display: block;" src="images/Education.png" alt="about me picture" />
             </div>
             
           </div>
@@ -129,7 +140,7 @@
       <!-- 4 sections ends here-->
     </div>
     <!-- footer starts here-->
-    <footer class="bg-danger-subtle text-white p-4">
+    <footer class="bg-danger-subtle text-white p-4" id="contact">
       <div class="row ">
         <div class="col-2 text-dark">
           <h2>Contact Me:</h2>
@@ -137,7 +148,7 @@
         </div>
         <div class="col">
             <a class="emailaddress" href=""  ><i class="fa fa-envelope"></i>zakiaarifahsan@outlook.com</a><br><br>
-            <a href="http://www.linkedin.com/in/zakia-arif" target="_blank"><i class="fa fa-linkedin-square"></i></a>
+            <a href="https://www.linkedin.com/in/zakia-arif" target="_blank"><i class="fa fa-linkedin-square"></i></a>
             <!-- <a href="">zakiaarifahsan@outlook.com</a> -->
             <a href="tel:4031234567"><i class="fa fa-phone"></i></a>
         </div>
